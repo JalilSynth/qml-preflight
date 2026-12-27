@@ -1,0 +1,115 @@
+{
+ "accuracy": {
+  "cases": 36,
+  "within_2_errors": 35,
+  "largest_z": 2.597360122310636
+ },
+ "cutoffs": {
+  "cases": 40,
+  "within_2_errors": 37,
+  "largest_z": 3.5746554788144693
+ },
+ "size_12": {
+  "hardware efficient, 2 layers": {
+   "walk": 1.0143966069142125,
+   "trend": 1.4754018220355258
+  },
+  "hardware efficient, n layers": {
+   "walk": 1.060039934819031,
+   "trend": 1.6041664495917254
+  },
+  "hardware efficient, 2 layers, all qubits read": {
+   "walk": 1.4730790969538508,
+   "trend": 1.141984589949153
+  },
+  "hardware efficient, n layers, small angles": {
+   "walk": 1.0590566966619468,
+   "trend": 1.0183270652841432
+  },
+  "ising, 2 layers": {
+   "walk": 1.0071272427304598,
+   "trend": 1.5267824531795111
+  },
+  "ising, n layers": {
+   "walk": 1.0309172275273968,
+   "trend": 1.6319686552061519
+  },
+  "matchgate, n layers": {
+   "walk": 1.0170470200658879,
+   "trend": 2.0098863168261514
+  },
+  "convolutional": {
+   "walk": 1.1001225401859727,
+   "trend": 1.8010644477341475
+  },
+  "scrambled, 4n gates": {
+   "walk": 1.0148619957537155,
+   "trend": 1.9303402558480152
+  }
+ },
+ "training": {
+  "hardware efficient, 2 layers": {
+   "shots": [
+    3
+   ],
+   "recommended": 0.9992842837460587,
+   "tenth": null
+  },
+  "hardware efficient, n layers": {
+   "shots": [
+    18
+   ],
+   "recommended": 0.9961490459471133,
+   "tenth": 0.7519101442375561
+  },
+  "hardware efficient, 2 layers, all qubits read": {
+   "shots": [
+    179
+   ],
+   "recommended": 0.9968541988792582,
+   "tenth": 0.9366156891833863
+  },
+  "hardware efficient, n layers, small angles": {
+   "shots": [
+    2
+   ],
+   "recommended": 0.9634240272158084,
+   "tenth": null
+  },
+  "ising, 2 layers": {
+   "shots": [
+    2
+   ],
+   "recommended": 0.9985271195672236,
+   "tenth": null
+  },
+  "ising, n layers": {
+   "shots": [
+    3
+   ],
+   "recommended": 0.9959176052343492,
+   "tenth": null
+  },
+  "matchgate, n layers": {
+   "shots": [
+    4
+   ],
+   "recommended": 0.9854111052899492,
+   "tenth": null
+  },
+  "convolutional": {
+   "shots": [
+    20
+   ],
+   "recommended": 0.9851210952862489,
+   "tenth": 0.6301713728967997
+  },
+  "scrambled, 4n gates": {
+   "shots": [
+    13
+   ],
+   "recommended": 0.9969074086031988,
+   "tenth": 0.6781931079227482
+  }
+ }
+}

@@ -1,0 +1,27 @@
+family,qubits,parameters,two_qubit_gates,light_cone,loss_rms,gradient_rms,gradient_rms_upper,shots_per_circuit,device,cost_per_step,cost_total,cutoff,cutoff_error,orbit,samples,verdict,reason,seconds
+"hardware efficient, 2 layers",30,150,58,8,0.423851,0.0705573,0.0727828,7.41528,IQM Garnet,133.5,13350,4,0.00278319,,20000,laptop,"only 8 qubits matter, a state vector is enough",0.0748386
+"hardware efficient, n layers",30,1830,870,30,0.0113652,0.00322466,0.00518463,4327.01,IQM Garnet,24061.4,2.40614e+06,,,,240000,candidate,gradients are visible and the simulators tried here do not reproduce it,12.8319
+"hardware efficient, 2 layers, all qubits read",30,150,58,30,0,0,0.00210042,10200,IQM Garnet,4527,452700,,,,680000,flat,"needs more than 10,000 shots per circuit to see a gradient",2.39974
+"hardware efficient, n layers, small angles",30,1830,870,30,0.872296,0.0543856,0.134938,3.63768,IQM Garnet,1628.7,162870,3,0.000197135,,20000,laptop,dropping Pauli strings above weight 3 keeps the answer,1.14887
+"ising, 2 layers",30,118,58,4,0.449333,0.0976265,0.0997884,3.7682,IQM Garnet,105.02,10502,3,0,,20000,laptop,"only 4 qubits matter, a state vector is enough",0.101276
+"ising, n layers",30,1770,870,30,0.273222,0.0628056,0.0655169,10.5565,IQM Garnet,1575.3,157530,,,1770,20000,laptop,"the observable only reaches 1,770 Pauli strings, an exact simulation",0.754625
+"matchgate, n layers",30,2640,1740,30,0.19862,0.0474761,0.0506126,19.1771,IQM Garnet,2349.6,234960,,,1770,20000,laptop,"the observable only reaches 1,770 Pauli strings, an exact simulation",1.36539
+convolutional,30,354,137,30,0.0316228,0.0083022,0.0129257,652.216,IQM Garnet,881.965,88196.5,,,,40000,candidate,gradients are visible and the simulators tried here do not reproduce it,6.27383
+"scrambled, 4n gates",30,270,120,30,0.175357,0.0350185,0.0384612,35.5675,IQM Garnet,240.3,24030,,,,20000,candidate,gradients are visible and the simulators tried here do not reproduce it,2.27804
+"hardware efficient, 2 layers",60,300,118,8,0.423438,0.0499032,0.0522031,14.8299,IQM Garnet,267,26700,4,0.00334635,,20000,laptop,"only 8 qubits matter, a state vector is enough",0.270601
+"hardware efficient, n layers",60,7260,3540,60,0,0,0.0021083,10123.9,IQM Garnet,217504,2.17504e+07,,,,674926,flat,"needs more than 10,000 shots per circuit to see a gradient",167.226
+"hardware efficient, 2 layers, all qubits read",60,300,118,60,0,0,0.00210042,10200,IQM Garnet,9054,905400,,,,680000,flat,"needs more than 10,000 shots per circuit to see a gradient",8.99645
+"hardware efficient, n layers, small angles",60,7260,3540,60,0.777385,0.0437856,0.113576,9.28725,IQM Garnet,6461.4,646140,3,0.00390437,,27548,laptop,dropping Pauli strings above weight 3 keeps the answer,8.88089
+"ising, 2 layers",60,238,118,4,0.452272,0.0688837,0.0709338,7.54385,IQM Garnet,211.82,21182,3,0,,20000,laptop,"only 4 qubits matter, a state vector is enough",0.164135
+"ising, n layers",60,7140,3540,60,0.229555,0.0382544,0.0405578,29.1299,IQM Garnet,6354.6,635460,,,7140,28010,laptop,"the observable only reaches 7,140 Pauli strings, an exact simulation",6.65815
+"matchgate, n layers",60,10680,7080,60,0.164381,0.0283719,0.0311365,54.3925,IQM Garnet,9505.2,950520,,,7140,28089,laptop,"the observable only reaches 7,140 Pauli strings, an exact simulation",8.38428
+convolutional,60,738,285,60,0.0155456,0.00308162,0.00618817,4737.5,IQM Garnet,10582,1.0582e+06,,,,120000,candidate,gradients are visible and the simulators tried here do not reproduce it,7.67592
+"scrambled, 4n gates",60,540,240,58,0.166283,0.0246419,0.0284699,72.0589,IQM Garnet,480.6,48060,,,,20000,candidate,gradients are visible and the simulators tried here do not reproduce it,6.4336
+"hardware efficient, 2 layers",100,500,198,8,0.422197,0.0386109,0.0411314,24.8046,IQM Garnet,445,44500,4,0.00392707,,20000,laptop,"only 8 qubits matter, a state vector is enough",0.507008
+"hardware efficient, 2 layers, all qubits read",100,500,198,100,0,0,0.00210042,10200,IQM Garnet,15090,1.509e+06,,,,680000,flat,"needs more than 10,000 shots per circuit to see a gradient",18.9249
+"hardware efficient, n layers, small angles",100,20100,9900,100,0.679048,0.0345817,0.115354,20.2779,IQM Garnet,17889,1.7889e+06,,,,24875,candidate,gradients are visible and the simulators tried here do not reproduce it,20.2049
+"ising, 2 layers",100,398,198,4,0.453762,0.0537711,0.0558946,12.3592,IQM Garnet,354.22,35422,3,0,,20000,laptop,"only 4 qubits matter, a state vector is enough",0.356572
+"ising, n layers",100,19900,9900,100,0.206728,0.0271755,0.0306135,58.3297,IQM Garnet,17711,1.7711e+06,,,19900,20100,laptop,"the observable only reaches 19,900 Pauli strings, an exact simulation",13.2042
+"matchgate, n layers",100,29800,19800,100,0.136488,0.0184608,0.0229069,129.582,IQM Garnet,29078.5,2.90785e+06,,,19900,20130,laptop,"the observable only reaches 19,900 Pauli strings, an exact simulation",19.0449
+convolutional,100,1264,487,100,0.00935414,0.00146744,0.00351878,20895.5,IQM Garnet,77353.1,7.73531e+06,,,,320000,flat,"needs more than 10,000 shots per circuit to see a gradient",15.004
+"scrambled, 4n gates",100,900,400,97,0.0897218,0.0116261,0.0175237,330.242,IQM Garnet,1401.93,140193,,,,20000,candidate,gradients are visible and the simulators tried here do not reproduce it,1.18409

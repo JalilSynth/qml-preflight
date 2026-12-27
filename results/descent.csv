@@ -1,0 +1,181 @@
+family,n,shots,seed,first,last
+"hardware efficient, 2 layers",8,1,0,0.671301,-0.997383
+"hardware efficient, 2 layers",8,1,1,-0.137232,-0.999124
+"hardware efficient, 2 layers",8,1,2,-0.824114,-0.999994
+"hardware efficient, 2 layers",8,1,3,-0.353154,-0.998943
+"hardware efficient, 2 layers",8,1,4,-0.286591,-0.997356
+"hardware efficient, 2 layers",8,10,0,0.671301,-0.99921
+"hardware efficient, 2 layers",8,10,1,-0.137232,-0.999919
+"hardware efficient, 2 layers",8,10,2,-0.824114,-0.999778
+"hardware efficient, 2 layers",8,10,3,-0.353154,-0.99876
+"hardware efficient, 2 layers",8,10,4,-0.286591,-0.999337
+"hardware efficient, 2 layers",8,100,0,0.671301,-0.998506
+"hardware efficient, 2 layers",8,100,1,-0.137232,-0.999918
+"hardware efficient, 2 layers",8,100,2,-0.824114,-0.999911
+"hardware efficient, 2 layers",8,100,3,-0.353154,-0.999739
+"hardware efficient, 2 layers",8,100,4,-0.286591,-0.999756
+"hardware efficient, 2 layers",8,0,0,0.671301,-0.999518
+"hardware efficient, 2 layers",8,0,1,-0.137232,-0.999882
+"hardware efficient, 2 layers",8,0,2,-0.824114,-0.999947
+"hardware efficient, 2 layers",8,0,3,-0.353154,-0.999979
+"hardware efficient, 2 layers",8,0,4,-0.286591,-0.999873
+"hardware efficient, n layers",8,1,0,0.0219683,-0.940024
+"hardware efficient, n layers",8,1,1,-0.0847138,-0.781566
+"hardware efficient, n layers",8,1,2,0.0743688,-0.928771
+"hardware efficient, n layers",8,1,3,0.0600907,-0.872141
+"hardware efficient, n layers",8,1,4,0.169636,-0.901893
+"hardware efficient, n layers",8,10,0,0.0219683,-0.998777
+"hardware efficient, n layers",8,10,1,-0.0847138,-0.995182
+"hardware efficient, n layers",8,10,2,0.0743688,-0.993724
+"hardware efficient, n layers",8,10,3,0.0600907,-0.995948
+"hardware efficient, n layers",8,10,4,0.169636,-0.995409
+"hardware efficient, n layers",8,100,0,0.0219683,-0.999775
+"hardware efficient, n layers",8,100,1,-0.0847138,-0.999473
+"hardware efficient, n layers",8,100,2,0.0743688,-0.999518
+"hardware efficient, n layers",8,100,3,0.0600907,-0.999035
+"hardware efficient, n layers",8,100,4,0.169636,-0.999481
+"hardware efficient, n layers",8,0,0,0.0219683,-0.999881
+"hardware efficient, n layers",8,0,1,-0.0847138,-0.999874
+"hardware efficient, n layers",8,0,2,0.0743688,-0.999721
+"hardware efficient, n layers",8,0,3,0.0600907,-0.999665
+"hardware efficient, n layers",8,0,4,0.169636,-0.999758
+"hardware efficient, 2 layers, all qubits read",8,1,0,-0.0234491,-0.563979
+"hardware efficient, 2 layers, all qubits read",8,1,1,-0.0578906,-0.0761626
+"hardware efficient, 2 layers, all qubits read",8,1,2,-0.20615,-0.92386
+"hardware efficient, 2 layers, all qubits read",8,1,3,-0.0123955,-0.773725
+"hardware efficient, 2 layers, all qubits read",8,1,4,-0.0256352,-0.00097596
+"hardware efficient, 2 layers, all qubits read",8,10,0,-0.0234491,-0.882246
+"hardware efficient, 2 layers, all qubits read",8,10,1,-0.0578906,-0.986784
+"hardware efficient, 2 layers, all qubits read",8,10,2,-0.20615,-0.993154
+"hardware efficient, 2 layers, all qubits read",8,10,3,-0.0123955,-0.992409
+"hardware efficient, 2 layers, all qubits read",8,10,4,-0.0256352,-0.0394758
+"hardware efficient, 2 layers, all qubits read",8,100,0,-0.0234491,-0.998828
+"hardware efficient, 2 layers, all qubits read",8,100,1,-0.0578906,-0.998228
+"hardware efficient, 2 layers, all qubits read",8,100,2,-0.20615,-0.999224
+"hardware efficient, 2 layers, all qubits read",8,100,3,-0.0123955,-0.998399
+"hardware efficient, 2 layers, all qubits read",8,100,4,-0.0256352,-0.998484
+"hardware efficient, 2 layers, all qubits read",8,0,0,-0.0234491,-0.999395
+"hardware efficient, 2 layers, all qubits read",8,0,1,-0.0578906,-0.999097
+"hardware efficient, 2 layers, all qubits read",8,0,2,-0.20615,-0.999568
+"hardware efficient, 2 layers, all qubits read",8,0,3,-0.0123955,-0.999426
+"hardware efficient, 2 layers, all qubits read",8,0,4,-0.0256352,-0.999757
+"hardware efficient, n layers, small angles",8,1,0,0.996544,-0.991825
+"hardware efficient, n layers, small angles",8,1,1,0.991333,-0.952906
+"hardware efficient, n layers, small angles",8,1,2,0.951343,-0.870382
+"hardware efficient, n layers, small angles",8,1,3,0.94044,-0.929034
+"hardware efficient, n layers, small angles",8,1,4,0.914945,-0.900444
+"hardware efficient, n layers, small angles",8,10,0,0.996544,-0.992637
+"hardware efficient, n layers, small angles",8,10,1,0.991333,-0.995448
+"hardware efficient, n layers, small angles",8,10,2,0.951343,-0.98439
+"hardware efficient, n layers, small angles",8,10,3,0.94044,-0.995509
+"hardware efficient, n layers, small angles",8,10,4,0.914945,-0.993249
+"hardware efficient, n layers, small angles",8,100,0,0.996544,-0.998662
+"hardware efficient, n layers, small angles",8,100,1,0.991333,-0.999229
+"hardware efficient, n layers, small angles",8,100,2,0.951343,-0.996031
+"hardware efficient, n layers, small angles",8,100,3,0.94044,-0.998261
+"hardware efficient, n layers, small angles",8,100,4,0.914945,-0.998453
+"hardware efficient, n layers, small angles",8,0,0,0.996544,-0.998873
+"hardware efficient, n layers, small angles",8,0,1,0.991333,-0.999277
+"hardware efficient, n layers, small angles",8,0,2,0.951343,-0.999581
+"hardware efficient, n layers, small angles",8,0,3,0.94044,-0.998776
+"hardware efficient, n layers, small angles",8,0,4,0.914945,-0.998694
+"ising, 2 layers",8,1,0,-0.288481,-0.99613
+"ising, 2 layers",8,1,1,-0.160623,-0.999193
+"ising, 2 layers",8,1,2,0.0245357,-0.993652
+"ising, 2 layers",8,1,3,0.46113,-0.996167
+"ising, 2 layers",8,1,4,0.266263,-0.993139
+"ising, 2 layers",8,10,0,-0.288481,-0.999406
+"ising, 2 layers",8,10,1,-0.160623,-0.999802
+"ising, 2 layers",8,10,2,0.0245357,-0.999653
+"ising, 2 layers",8,10,3,0.46113,-0.999455
+"ising, 2 layers",8,10,4,0.266263,-0.999055
+"ising, 2 layers",8,100,0,-0.288481,-0.999979
+"ising, 2 layers",8,100,1,-0.160623,-0.999994
+"ising, 2 layers",8,100,2,0.0245357,-0.999423
+"ising, 2 layers",8,100,3,0.46113,-0.99965
+"ising, 2 layers",8,100,4,0.266263,-0.999514
+"ising, 2 layers",8,0,0,-0.288481,-0.999925
+"ising, 2 layers",8,0,1,-0.160623,-0.999827
+"ising, 2 layers",8,0,2,0.0245357,-0.999471
+"ising, 2 layers",8,0,3,0.46113,-0.999763
+"ising, 2 layers",8,0,4,0.266263,-0.999827
+"ising, n layers",8,1,0,-0.290907,-0.988232
+"ising, n layers",8,1,1,-0.215706,-0.992118
+"ising, n layers",8,1,2,0.088974,-0.979526
+"ising, n layers",8,1,3,0.0308773,-0.995447
+"ising, n layers",8,1,4,-0.292991,-0.973856
+"ising, n layers",8,10,0,-0.290907,-0.998472
+"ising, n layers",8,10,1,-0.215706,-0.998154
+"ising, n layers",8,10,2,0.088974,-0.999031
+"ising, n layers",8,10,3,0.0308773,-0.999749
+"ising, n layers",8,10,4,-0.292991,-0.999377
+"ising, n layers",8,100,0,-0.290907,-0.999881
+"ising, n layers",8,100,1,-0.215706,-0.999483
+"ising, n layers",8,100,2,0.088974,-0.999552
+"ising, n layers",8,100,3,0.0308773,-0.999438
+"ising, n layers",8,100,4,-0.292991,-0.999544
+"ising, n layers",8,0,0,-0.290907,-0.999906
+"ising, n layers",8,0,1,-0.215706,-0.999644
+"ising, n layers",8,0,2,0.088974,-0.999865
+"ising, n layers",8,0,3,0.0308773,-0.999796
+"ising, n layers",8,0,4,-0.292991,-0.999911
+"matchgate, n layers",8,1,0,-0.034154,-0.98263
+"matchgate, n layers",8,1,1,-0.215286,-0.970312
+"matchgate, n layers",8,1,2,0.379349,-0.981267
+"matchgate, n layers",8,1,3,0.151492,-0.935715
+"matchgate, n layers",8,1,4,0.341069,-0.987725
+"matchgate, n layers",8,10,0,-0.034154,-0.997608
+"matchgate, n layers",8,10,1,-0.215286,-0.997519
+"matchgate, n layers",8,10,2,0.379349,-0.995507
+"matchgate, n layers",8,10,3,0.151492,-0.9971
+"matchgate, n layers",8,10,4,0.341069,-0.996021
+"matchgate, n layers",8,100,0,-0.034154,-0.999585
+"matchgate, n layers",8,100,1,-0.215286,-0.99976
+"matchgate, n layers",8,100,2,0.379349,-0.999514
+"matchgate, n layers",8,100,3,0.151492,-0.999521
+"matchgate, n layers",8,100,4,0.341069,-0.999452
+"matchgate, n layers",8,0,0,-0.034154,-0.999801
+"matchgate, n layers",8,0,1,-0.215286,-0.999818
+"matchgate, n layers",8,0,2,0.379349,-0.999501
+"matchgate, n layers",8,0,3,0.151492,-0.999743
+"matchgate, n layers",8,0,4,0.341069,-0.999809
+convolutional,8,1,0,-0.075683,-0.643066
+convolutional,8,1,1,-0.221931,-0.81025
+convolutional,8,1,2,0.285599,-0.846715
+convolutional,8,1,3,-0.00104739,-0.436022
+convolutional,8,1,4,0.137067,-0.920861
+convolutional,8,10,0,-0.075683,-0.998822
+convolutional,8,10,1,-0.221931,-0.984027
+convolutional,8,10,2,0.285599,-0.992659
+convolutional,8,10,3,-0.00104739,-0.977707
+convolutional,8,10,4,0.137067,-0.996676
+convolutional,8,100,0,-0.075683,-0.999024
+convolutional,8,100,1,-0.221931,-0.998848
+convolutional,8,100,2,0.285599,-0.999315
+convolutional,8,100,3,-0.00104739,-0.998838
+convolutional,8,100,4,0.137067,-0.999487
+convolutional,8,0,0,-0.075683,-0.999913
+convolutional,8,0,1,-0.221931,-0.999935
+convolutional,8,0,2,0.285599,-0.999595
+convolutional,8,0,3,-0.00104739,-0.999722
+convolutional,8,0,4,0.137067,-0.999736
+"scrambled, 4n gates",8,1,0,0.0669862,-0.606411
+"scrambled, 4n gates",8,1,1,-0.273906,-0.935016
+"scrambled, 4n gates",8,1,2,0.0556635,-0.699053
+"scrambled, 4n gates",8,1,3,-0.159828,-0.800797
+"scrambled, 4n gates",8,1,4,-0.011021,-0.636653
+"scrambled, 4n gates",8,10,0,0.0669862,-0.995193
+"scrambled, 4n gates",8,10,1,-0.273906,-0.997949
+"scrambled, 4n gates",8,10,2,0.0556635,-0.989177
+"scrambled, 4n gates",8,10,3,-0.159828,-0.991412
+"scrambled, 4n gates",8,10,4,-0.011021,-0.970137
+"scrambled, 4n gates",8,100,0,0.0669862,-0.999032
+"scrambled, 4n gates",8,100,1,-0.273906,-0.999726
+"scrambled, 4n gates",8,100,2,0.0556635,-0.999006
+"scrambled, 4n gates",8,100,3,-0.159828,-0.99965
+"scrambled, 4n gates",8,100,4,-0.011021,-0.999023
+"scrambled, 4n gates",8,0,0,0.0669862,-0.999834
+"scrambled, 4n gates",8,0,1,-0.273906,-0.999864
+"scrambled, 4n gates",8,0,2,0.0556635,-0.999824
+"scrambled, 4n gates",8,0,3,-0.159828,-0.99996
+"scrambled, 4n gates",8,0,4,-0.011021,-0.999809
